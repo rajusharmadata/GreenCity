@@ -1,5 +1,4 @@
 import AuthCard from '../../components/auth/AuthCard'
-import Link from 'next/link'
 
 export default function LoginPage() {
   return (
@@ -17,21 +16,7 @@ export default function LoginPage() {
 
       {/* Legal */}
       <p className="mt-8 text-xs text-gray-500 text-center max-w-sm">
-        By continuing, you agree to GreenCity&apos;s{' '}
-        <Link
-          href="/terms"
-          className="text-gray-300 underline underline-offset-2 hover:text-white"
-        >
-          Terms of Service
-        </Link>{' '}
-        and{' '}
-        <Link
-          href="/privacy"
-          className="text-gray-300 underline underline-offset-2 hover:text-white"
-        >
-          Privacy Policy
-        </Link>
-        .
+        By continuing, you agree to use GreenCity responsibly and keep your account details accurate.
       </p>
     </div>
   )

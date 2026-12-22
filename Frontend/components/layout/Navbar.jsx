@@ -29,10 +29,10 @@ export default function Navbar() {
           </Link>
         ))}
         <Link
-          href="/support"
+          href="/auth"
           className="text-sm font-semibold text-green-400 border border-green-500/60 rounded-full px-5 py-2 hover:bg-green-500/10 transition-colors duration-200"
         >
-          Support
+          Sign in
         </Link>
       </div>
     </nav>

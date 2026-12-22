@@ -1,7 +1,7 @@
-import React from 'react'
+import DashboardPage from './dashboard/page'
 
-function page() {
-  return <div>page</div>
+// The dashboard is the product's home screen, so / renders it directly
+// instead of a separate landing page.
+export default function HomePage() {
+  return <DashboardPage />
 }
-
-export default page
